@@ -34,7 +34,6 @@ const footerLinks = {
       { name: "Contact", href: "/contact-us" },
     ],
   },
-
 };
 
 /* Footer with newsletter signup and navigation links */
@@ -73,23 +72,39 @@ export function Footer() {
         <div className="flex flex-col gap-10 md:flex-row md:items-start md:justify-between">
           {/* Brand */}
           <div className="w-full md:max-w-sm">
-            <Link href="/" className="flex items-center gap-2.5 mb-5  focus:ring-primary focus:outline-none rounded-xl">
+            <Link
+              href="/"
+              className="flex items-center gap-2.5 mb-5  focus:ring-primary focus:outline-none rounded-xl"
+            >
               <div className="w-10 h-10 rounded-xl bg-white flex items-center justify-center">
                 <Zap className="w-5 h-5 text-foreground" />
               </div>
               <span className="text-xl font-bold">StackAi</span>
             </Link>
             <p className="text-sm text-white/50 mb-8 max-w-xs leading-relaxed font-normal">
-              Enterprise consultancy delivering proven results through AI-accelerated methodologies.
+              Enterprise consultancy delivering proven results through
+              AI-accelerated methodologies.
             </p>
             <div className="flex gap-4">
-              <Link href="#" className="w-10 h-10 rounded-xl bg-white/8 flex items-center justify-center text-white/60 hover:bg-primary/10/20 hover:text-primary transition-all focus:ring-2 focus:ring-primary focus:outline-none">
+              <Link
+                href="https://www.linkedin.com/company/bdatasolutions"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-10 h-10 rounded-xl bg-white/8 flex items-center justify-center text-white/60 hover:bg-primary/10/20 hover:text-primary transition-all focus:ring-2 focus:ring-primary focus:outline-none"
+              >
                 <Linkedin className="w-5 h-5" />
               </Link>
-              <Link href="#" className="w-10 h-10 rounded-xl bg-white/8 flex items-center justify-center text-white/60 hover:bg-primary/10/20 hover:text-primary transition-all focus:ring-2 focus:ring-primary focus:outline-none">
+              <Link
+                href="https://x.com/bdatasolutions"
+                target="_blank"
+                className="w-10 h-10 rounded-xl bg-white/8 flex items-center justify-center text-white/60 hover:bg-primary/10/20 hover:text-primary transition-all focus:ring-2 focus:ring-primary focus:outline-none"
+              >
                 <Twitter className="w-5 h-5" />
               </Link>
-              <Link href="#" className="w-10 h-10 rounded-xl bg-white/8 flex items-center justify-center text-white/60 hover:bg-primary/10/20 hover:text-primary transition-all focus:ring-2 focus:ring-primary focus:outline-none">
+              <Link
+                href="#"
+                className="w-10 h-10 rounded-xl bg-white/8 flex items-center justify-center text-white/60 hover:bg-primary/10/20 hover:text-primary transition-all focus:ring-2 focus:ring-primary focus:outline-none"
+              >
                 <Youtube className="w-5 h-5" />
               </Link>
             </div>
@@ -100,7 +115,9 @@ export function Footer() {
           <div className="flex w-full flex-col gap-10 sm:flex-row sm:flex-wrap sm:gap-12 md:w-auto md:flex-nowrap md:gap-16">
             {Object.values(footerLinks).map((section) => (
               <div key={section.title} className="min-w-[140px]">
-                <h4 className="font-bold mb-5 text-sm text-white/80">{section.title}</h4>
+                <h4 className="font-bold mb-5 text-sm text-white/80">
+                  {section.title}
+                </h4>
                 <ul className="space-y-3">
                   {section.links.map((link) => (
                     <li key={link.name}>
@@ -125,9 +142,24 @@ export function Footer() {
           <div className="flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-white/40 font-normal">
             <p>© 2026 StackAi Consulting. All rights reserved.</p>
             <div className="flex gap-8">
-              <Link href="#" className="hover:text-primary transition-colors focus:ring-2 focus:ring-primary focus:outline-none rounded">Privacy Policy</Link>
-              <Link href="#" className="hover:text-primary transition-colors focus:ring-2 focus:ring-primary focus:outline-none rounded">Terms of Service</Link>
-              <Link href="#" className="hover:text-primary transition-colors focus:ring-2 focus:ring-primary focus:outline-none rounded">Cookie Settings</Link>
+              <Link
+                href="#"
+                className="hover:text-primary transition-colors focus:ring-2 focus:ring-primary focus:outline-none rounded"
+              >
+                Privacy Policy
+              </Link>
+              <Link
+                href="#"
+                className="hover:text-primary transition-colors focus:ring-2 focus:ring-primary focus:outline-none rounded"
+              >
+                Terms of Service
+              </Link>
+              <Link
+                href="#"
+                className="hover:text-primary transition-colors focus:ring-2 focus:ring-primary focus:outline-none rounded"
+              >
+                Cookie Settings
+              </Link>
             </div>
           </div>
         </div>

@@ -15,7 +15,6 @@ const getAccessToken = async () => {
   const clientId = process.env.GOOGLE_CLIENT_ID;
   const clientSecret = process.env.GOOGLE_CLIENT_SECRET;
   const refreshToken = process.env.GOOGLE_CLIENT_REFRESH_TOKEN;
-console.log(clientId, clientSecret, refreshToken,"google");
   if (!clientId || !clientSecret || !refreshToken) {
     throw new Error("Missing Google OAuth environment variables.");
   }
@@ -34,13 +33,11 @@ console.log(clientId, clientSecret, refreshToken,"google");
   });
 
   if (!response.ok) {
-    console.log(response,"response");
     const errorText = await response.text();
     throw new Error(`Failed to fetch access token: ${errorText}`);
   }
 
   const data = (await response.json()) as { access_token?: string };
-  console.log(data,"data");
   if (!data.access_token) {
     throw new Error("Access token missing from response.");
   }
@@ -79,7 +76,9 @@ export default async function handler(
 
     const accessToken = await getAccessToken();
     const transporter = nodemailer.createTransport({
-      service: "gmail",
+      host: "smtp.gmail.com",
+      port: 465,
+      secure: true,
       auth: {
         type: "OAuth2",
         user: fromUser,
@@ -87,6 +86,9 @@ export default async function handler(
         clientSecret: process.env.GOOGLE_CLIENT_SECRET,
         refreshToken: process.env.GOOGLE_CLIENT_REFRESH_TOKEN,
         accessToken,
+      },
+      tls: {
+        rejectUnauthorized: false, // Disable SSL certificate validation
       },
     });
 
