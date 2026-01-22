@@ -12,52 +12,53 @@ import {
   ArrowRight,
   CheckCircle2,
   Network,
-  Signal
+  Signal,
 } from "lucide-react";
 import Head from "next/head";
 import { useNavigate } from "@/hooks/useNavigate";
+import Image from "next/image";
 
 const capabilities = [
   {
     icon: Network,
     title: "Network Orchestration",
-    description: "Intelligent network management and automation platforms."
+    description: "Intelligent network management and automation platforms.",
   },
   {
     icon: Wifi,
     title: "5G Solutions",
-    description: "Next-generation network infrastructure and edge computing."
+    description: "Next-generation network infrastructure and edge computing.",
   },
   {
     icon: Users,
     title: "Customer Experience",
-    description: "Digital engagement platforms for subscriber management."
+    description: "Digital engagement platforms for subscriber management.",
   },
   {
     icon: BarChart3,
     title: "Revenue Assurance",
-    description: "AI-driven billing accuracy and fraud detection systems."
+    description: "AI-driven billing accuracy and fraud detection systems.",
   },
   {
     icon: Smartphone,
     title: "Digital Services",
-    description: "OTT and value-added service delivery platforms."
+    description: "OTT and value-added service delivery platforms.",
   },
   {
     icon: Shield,
     title: "Network Security",
-    description: "Comprehensive cybersecurity for telecom infrastructure."
-  }
+    description: "Comprehensive cybersecurity for telecom infrastructure.",
+  },
 ];
 
 const stats = [
   { value: "100M+", label: "Subscribers Served" },
   { value: "99.99%", label: "Network Uptime" },
-  { value: "45%", label: "OpEx Reduction" }
+  { value: "45%", label: "OpEx Reduction" },
 ];
 
 export default function TelecomPage() {
-  const navigate = useNavigate()
+  const navigate = useNavigate();
   return (
     <div className="min-h-screen bg-background">
       <Head>
@@ -100,12 +101,16 @@ export default function TelecomPage() {
               Telecommunications
             </h1>
             <p className="text-xl text-muted-foreground mb-8 max-w-2xl">
-              Enabling telecom operators to thrive in the digital age. From network
-              modernization to customer experience transformation, we deliver
-              solutions that drive growth and operational excellence.
+              Enabling telecom operators to thrive in the digital age. From
+              network modernization to customer experience transformation, we
+              deliver solutions that drive growth and operational excellence.
             </p>
             <div className="flex flex-wrap gap-4">
-              <Button size="lg" className="gap-2" onClick={() => navigate("/contact-us")}>
+              <Button
+                size="lg"
+                className="gap-2"
+                onClick={() => navigate("/contact-us")}
+              >
                 Request Demo <ArrowRight className="w-4 h-4" />
               </Button>
             </div>
@@ -145,7 +150,8 @@ export default function TelecomPage() {
               Telecom Technology Solutions
             </h2>
             <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-              Comprehensive platforms designed for modern telecommunications operators
+              Comprehensive platforms designed for modern telecommunications
+              operators
             </p>
           </motion.div>
 
@@ -162,7 +168,9 @@ export default function TelecomPage() {
                 <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center mb-4 group-hover:bg-primary/10/20 transition-colors">
                   <cap.icon className="w-6 h-6 text-primary" />
                 </div>
-                <h3 className="text-lg font-semibold text-foreground mb-2">{cap.title}</h3>
+                <h3 className="text-lg font-semibold text-foreground mb-2">
+                  {cap.title}
+                </h3>
                 <p className="text-muted-foreground">{cap.description}</p>
               </motion.div>
             ))}
@@ -188,7 +196,13 @@ export default function TelecomPage() {
                 increasingly competitive landscape.
               </p>
               <div className="space-y-4">
-                {["5G Monetization", "AI-Powered NOC", "Zero-Touch Provisioning", "Open RAN Integration", "Cloud-Native BSS"].map((item) => (
+                {[
+                  "5G Monetization",
+                  "AI-Powered NOC",
+                  "Zero-Touch Provisioning",
+                  "Open RAN Integration",
+                  "Cloud-Native BSS",
+                ].map((item) => (
                   <div key={item} className="flex items-center gap-3">
                     <CheckCircle2 className="w-5 h-5 text-primary" />
                     <span className="text-foreground font-medium">{item}</span>
@@ -202,9 +216,16 @@ export default function TelecomPage() {
               viewport={{ once: true }}
               className="relative"
             >
-              <div className="aspect-square rounded-2xl bg-gradient-to-br from-primary/10 to-primary/5 flex items-center justify-center">
+              <Image
+                src="/assets/telecommunication-tower-with-5g-cellular-network-antenna-city-sunset-background.jpg"
+                alt="Finance Compliance"
+                width={400}
+                height={400}
+                className="rounded-2xl w-full h-auto"
+              />
+              {/* <div className="aspect-square rounded-2xl bg-gradient-to-br from-primary/10 to-primary/5 flex items-center justify-center">
                 <Signal className="w-32 h-32 text-primary/30" />
-              </div>
+              </div> */}
             </motion.div>
           </div>
         </div>
@@ -225,7 +246,12 @@ export default function TelecomPage() {
               Partner with us to transform your telecom operations and deliver
               exceptional experiences in the 5G era and beyond.
             </p>
-            <Button size="lg" variant="secondary" className="gap-2" onClick={() => navigate("/contact-us")}>
+            <Button
+              size="lg"
+              variant="secondary"
+              className="gap-2"
+              onClick={() => navigate("/contact-us")}
+            >
               Schedule Consultation <ArrowRight className="w-4 h-4" />
             </Button>
           </motion.div>

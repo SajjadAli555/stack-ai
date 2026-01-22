@@ -12,57 +12,63 @@ import {
   ArrowRight,
   CheckCircle2,
   Factory,
-  Sun
+  Sun,
 } from "lucide-react";
 import Head from "next/head";
 import { useNavigate } from "@/hooks/useNavigate";
+import Image from "next/image";
 
 const capabilities = [
   {
     icon: Gauge,
     title: "Smart Grid Solutions",
-    description: "Real-time grid monitoring and intelligent load management systems."
+    description:
+      "Real-time grid monitoring and intelligent load management systems.",
   },
   {
     icon: Leaf,
     title: "Renewable Integration",
-    description: "Platforms for managing solar, wind, and hybrid energy portfolios."
+    description:
+      "Platforms for managing solar, wind, and hybrid energy portfolios.",
   },
   {
     icon: BarChart3,
     title: "Energy Analytics",
-    description: "Advanced analytics for consumption forecasting and optimization."
+    description:
+      "Advanced analytics for consumption forecasting and optimization.",
   },
   {
     icon: Shield,
     title: "Critical Infrastructure",
-    description: "NERC CIP compliant cybersecurity for energy sector systems."
+    description: "NERC CIP compliant cybersecurity for energy sector systems.",
   },
   {
     icon: Settings,
     title: "Asset Management",
-    description: "Digital twin and predictive maintenance for energy assets."
+    description: "Digital twin and predictive maintenance for energy assets.",
   },
   {
     icon: Factory,
     title: "SCADA Integration",
-    description: "Secure integration with industrial control systems and SCADA."
-  }
+    description:
+      "Secure integration with industrial control systems and SCADA.",
+  },
 ];
 
 const stats = [
   { value: "50GW+", label: "Capacity Managed" },
   { value: "98%", label: "Grid Reliability" },
-  { value: "25%", label: "Efficiency Gains" }
+  { value: "25%", label: "Efficiency Gains" },
 ];
 
 export default function EnergyPage() {
-
   const navigate = useNavigate();
   return (
     <div className="min-h-screen bg-background">
       <Head>
-        <title>StackAi Energy Industry Solutions | Enterprise AI Solutions</title>
+        <title>
+          StackAi Energy Industry Solutions | Enterprise AI Solutions
+        </title>
         <meta
           name="description"
           content="Enterprise consultancy delivering AI strategy, agents, and RAG systems with measurable outcomes."
@@ -102,14 +108,17 @@ export default function EnergyPage() {
             </h1>
             <p className="text-xl text-muted-foreground mb-8 max-w-2xl">
               Powering the future of energy with intelligent digital solutions.
-              From smart grid modernization to renewable energy management, we help
-              utilities adapt to the evolving energy landscape.
+              From smart grid modernization to renewable energy management, we
+              help utilities adapt to the evolving energy landscape.
             </p>
             <div className="flex flex-wrap gap-4">
-              <Button size="lg" className="gap-2" onClick={() => navigate("/contact-us")}>
+              <Button
+                size="lg"
+                className="gap-2"
+                onClick={() => navigate("/contact-us")}
+              >
                 Request Demo <ArrowRight className="w-4 h-4" />
               </Button>
-
             </div>
           </motion.div>
         </div>
@@ -147,7 +156,8 @@ export default function EnergyPage() {
               Energy Sector Solutions
             </h2>
             <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-              Digital platforms designed for the unique demands of energy and utilities
+              Digital platforms designed for the unique demands of energy and
+              utilities
             </p>
           </motion.div>
 
@@ -164,7 +174,9 @@ export default function EnergyPage() {
                 <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center mb-4 group-hover:bg-primary/10/20 transition-colors">
                   <cap.icon className="w-6 h-6 text-primary" />
                 </div>
-                <h3 className="text-lg font-semibold text-foreground mb-2">{cap.title}</h3>
+                <h3 className="text-lg font-semibold text-foreground mb-2">
+                  {cap.title}
+                </h3>
                 <p className="text-muted-foreground">{cap.description}</p>
               </motion.div>
             ))}
@@ -185,11 +197,18 @@ export default function EnergyPage() {
                 Enabling the Energy Transition
               </h2>
               <p className="text-lg text-muted-foreground mb-8">
-                Our solutions help utilities navigate the transition to cleaner energy
-                while maintaining reliability and managing grid complexity.
+                Our solutions help utilities navigate the transition to cleaner
+                energy while maintaining reliability and managing grid
+                complexity.
               </p>
               <div className="space-y-4">
-                {["Net-Zero Planning", "EV Infrastructure", "Demand Response", "Carbon Tracking", "Distributed Energy"].map((item) => (
+                {[
+                  "Net-Zero Planning",
+                  "EV Infrastructure",
+                  "Demand Response",
+                  "Carbon Tracking",
+                  "Distributed Energy",
+                ].map((item) => (
                   <div key={item} className="flex items-center gap-3">
                     <CheckCircle2 className="w-5 h-5 text-primary" />
                     <span className="text-foreground font-medium">{item}</span>
@@ -203,9 +222,16 @@ export default function EnergyPage() {
               viewport={{ once: true }}
               className="relative"
             >
-              <div className="aspect-square rounded-2xl bg-gradient-to-br from-primary/10 to-primary/5 flex items-center justify-center">
+              <Image
+                src="/assets/captivating-digital-illustration-futuristic-world-environment-day.jpg"
+                alt="Finance Compliance"
+                width={400}
+                height={400}
+                className="rounded-2xl w-full h-auto"
+              />
+              {/* <div className="aspect-square rounded-2xl bg-gradient-to-br from-primary/10 to-primary/5 flex items-center justify-center">
                 <Sun className="w-32 h-32 text-primary/30" />
-              </div>
+              </div> */}
             </motion.div>
           </div>
         </div>
@@ -223,10 +249,16 @@ export default function EnergyPage() {
               Power Your Digital Transformation
             </h2>
             <p className="text-lg opacity-90 mb-8 max-w-2xl mx-auto">
-              Partner with us to modernize your energy infrastructure and prepare
-              for the future of sustainable power generation and distribution.
+              Partner with us to modernize your energy infrastructure and
+              prepare for the future of sustainable power generation and
+              distribution.
             </p>
-            <Button size="lg" variant="secondary" className="gap-2" onClick={() => navigate("/contact-us")}>
+            <Button
+              size="lg"
+              variant="secondary"
+              className="gap-2"
+              onClick={() => navigate("/contact-us")}
+            >
               Schedule Consultation <ArrowRight className="w-4 h-4" />
             </Button>
           </motion.div>

@@ -12,48 +12,54 @@ import {
   ArrowRight,
   CheckCircle2,
   Activity,
-  Microscope
+  Microscope,
 } from "lucide-react";
 import Head from "next/head";
 import { useNavigate } from "@/hooks/useNavigate";
+import Image from "next/image";
 
 const capabilities = [
   {
     icon: Stethoscope,
     title: "Clinical Systems",
-    description: "EHR integration and clinical workflow optimization for healthcare providers."
+    description:
+      "EHR integration and clinical workflow optimization for healthcare providers.",
   },
   {
     icon: Shield,
     title: "PHIPA Compliance",
-    description: "Solutions designed for Canadian healthcare privacy and security requirements."
+    description:
+      "Solutions designed for Canadian healthcare privacy and security requirements.",
   },
   {
     icon: Brain,
     title: "AI Diagnostics",
-    description: "Machine learning tools for clinical decision support and diagnostics."
+    description:
+      "Machine learning tools for clinical decision support and diagnostics.",
   },
   {
     icon: Users,
     title: "Patient Portals",
-    description: "Digital patient engagement platforms for improved care coordination."
+    description:
+      "Digital patient engagement platforms for improved care coordination.",
   },
   {
     icon: FileText,
     title: "Health Records",
-    description: "Secure electronic health record management and interoperability."
+    description:
+      "Secure electronic health record management and interoperability.",
   },
   {
     icon: Activity,
     title: "Remote Monitoring",
-    description: "IoT-enabled patient monitoring and telehealth solutions."
-  }
+    description: "IoT-enabled patient monitoring and telehealth solutions.",
+  },
 ];
 
 const stats = [
   { value: "12M+", label: "Patient Records Managed" },
   { value: "200+", label: "Healthcare Facilities" },
-  { value: "40%", label: "Efficiency Improvement" }
+  { value: "40%", label: "Efficiency Improvement" },
 ];
 
 export default function HealthcarePage() {
@@ -100,15 +106,18 @@ export default function HealthcarePage() {
               Healthcare & <span className="text-primary">Life Sciences</span>
             </h1>
             <p className="text-xl text-muted-foreground mb-8 max-w-2xl">
-              Transforming patient care through innovative digital health solutions.
-              We build secure, compliant platforms that empower healthcare providers
-              and improve patient outcomes.
+              Transforming patient care through innovative digital health
+              solutions. We build secure, compliant platforms that empower
+              healthcare providers and improve patient outcomes.
             </p>
             <div className="flex flex-wrap gap-4">
-              <Button size="lg" className="gap-2" onClick={() => navigate("/contact-us")}>
+              <Button
+                size="lg"
+                className="gap-2"
+                onClick={() => navigate("/contact-us")}
+              >
                 Request Demo <ArrowRight className="w-4 h-4" />
               </Button>
-
             </div>
           </motion.div>
         </div>
@@ -146,7 +155,8 @@ export default function HealthcarePage() {
               Healthcare Technology Solutions
             </h2>
             <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-              Comprehensive digital health platforms designed for modern care delivery
+              Comprehensive digital health platforms designed for modern care
+              delivery
             </p>
           </motion.div>
 
@@ -163,7 +173,9 @@ export default function HealthcarePage() {
                 <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center mb-4 group-hover:bg-primary/10/20 transition-colors">
                   <cap.icon className="w-6 h-6 text-primary" />
                 </div>
-                <h3 className="text-lg font-semibold text-foreground mb-2">{cap.title}</h3>
+                <h3 className="text-lg font-semibold text-foreground mb-2">
+                  {cap.title}
+                </h3>
                 <p className="text-muted-foreground">{cap.description}</p>
               </motion.div>
             ))}
@@ -185,10 +197,17 @@ export default function HealthcarePage() {
               </h2>
               <p className="text-lg text-muted-foreground mb-8">
                 Our platforms are designed from the ground up to meet healthcare
-                regulatory requirements while enabling innovation in patient care.
+                regulatory requirements while enabling innovation in patient
+                care.
               </p>
               <div className="space-y-4">
-                {["PHIPA Compliant", "HIPAA Ready", "HL7 FHIR Integration", "SOC 2 Type II", "PIPEDA Privacy"].map((item) => (
+                {[
+                  "PHIPA Compliant",
+                  "HIPAA Ready",
+                  "HL7 FHIR Integration",
+                  "SOC 2 Type II",
+                  "PIPEDA Privacy",
+                ].map((item) => (
                   <div key={item} className="flex items-center gap-3">
                     <CheckCircle2 className="w-5 h-5 text-primary" />
                     <span className="text-foreground font-medium">{item}</span>
@@ -202,9 +221,16 @@ export default function HealthcarePage() {
               viewport={{ once: true }}
               className="relative"
             >
-              <div className="aspect-square rounded-2xl bg-gradient-to-br from-primary/10 to-primary/5 flex items-center justify-center">
+              <Image
+                src="/assets/man-lab-coat-points-graph-that-says-scientist.jpg"
+                alt="Finance Compliance"
+                width={400}
+                height={400}
+                className="rounded-2xl w-full h-auto"
+              />
+              {/* <div className="aspect-square rounded-2xl bg-gradient-to-br from-primary/10 to-primary/5 flex items-center justify-center">
                 <Microscope className="w-32 h-32 text-primary/30" />
-              </div>
+              </div> */}
             </motion.div>
           </div>
         </div>
@@ -222,10 +248,16 @@ export default function HealthcarePage() {
               Transform Patient Care Today
             </h2>
             <p className="text-lg opacity-90 mb-8 max-w-2xl mx-auto">
-              Partner with us to build the next generation of healthcare technology
-              that improves outcomes while ensuring privacy and security.
+              Partner with us to build the next generation of healthcare
+              technology that improves outcomes while ensuring privacy and
+              security.
             </p>
-            <Button size="lg" variant="secondary" className="gap-2" onClick={() => navigate("/contact-us")}>
+            <Button
+              size="lg"
+              variant="secondary"
+              className="gap-2"
+              onClick={() => navigate("/contact-us")}
+            >
               Schedule Consultation <ArrowRight className="w-4 h-4" />
             </Button>
           </motion.div>
